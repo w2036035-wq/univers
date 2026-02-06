@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    
+}
+.premier{
+    display: flex;
+    text-decoration: none;
+    text-align: center;
+    justify-content: space-between;
+    padding: 10px 75px;
+    background-color: aqua;
+    font-family: cursive;
+}
+.logo span{
+    color: blue;
+    font-family: cursive;
+}
+.liens{
+    justify-content: space-between;
+    font-size: 20px;
+    align-items: center;
+    gap: 40px;
+}
+.liens a{
+    text-decoration: none;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.auteur{
+    display: flex;
+    padding: 10px 0;
+    font-size: 40px;
+
+}
+.auteur img{
+    height: 40%;
+    width: 40%;
+    
+}
